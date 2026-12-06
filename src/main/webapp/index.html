@@ -2,27 +2,46 @@
 <html>
 	<head> <!-- cabecera del doc, info relevante sobre cómo se programa x dentro -->
 		<meta charset="UTF-8">
+		<link rel = "stylesheet" 
+			  type = "text/css" 
+			  href = estilos.css />
+		<title>Gestión hospitalaria</title>
 	</head>
 	<body> <!-- cuerpo d web, son cosas q se van a ver -->
+		<header>
+			<table>
+				<tr>
+					<td><img src = "logo.png"/></td>
+					<td><h1>Gestión hospitalaria</h1></td>
+				</tr>	
+			</table>
+		</header>
 		
-		<table>
-			<tr>
-				<th><img src = "logo.png"/></th>
-				<th><h1>Gestión hospitalaria</h1></th>
-		</table>
 		<nav>
-			<a href = "index.html" >Inicio</a>
+			<a href = "index.html">Inicio</a>
 			<a href = "alta.html">Alta</a>
 			<a href = "baja.html">Baja</a>
 			<a href = "consulta.html">Consulta</a>
 		</nav>
-		<h2>Inicio</h2>
-		<table>
-			<tr>
-				<td><article>Este es el contenido del artículo</article>
-				<p>Este es el segundo párrafo<p></td>
-				<td><aside><img src = "imagen2.png"/></aside></td>
-		</table>
-		<footer>Mónica Jiménez Blas. Enviar email a: monica.jblas@alumnos.upm.es</footer>
+		
+		<section> 
+			<h1>Inicio</h1>
+			<table>
+				<tr>
+					<td>
+						<p>Este es el contenido del artículo</p>
+						<p>Este es el segundo párrafo<p>
+					</td>
+					<td><aside><img src="imagen2.png"
+									onmouseout = "this.src='imagen2.png'" 
+									onmouseover = "this.src='imagen3.png'"
+									onclick = "this.src='imagen1.png'"/>
+						</aside>
+					</td>
+			</table>
+		</section>
+		
+		<footer><p>Mónica Jiménez Blas. Enviar email a: <a href = "mailto: monica.jblas@alumnos.upm.es">monica.jblas@alumnos.upm.es</a></p>
+		</footer>
 	</body>
 </html>

@@ -1,0 +1,45 @@
+@charset "UTF-8";
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-size: 16px;
+	font-family: Georgia, serif;
+}
+
+header, nav, section {
+	background: #dbf1ff;
+	border: 1px solid #999;
+	padding: 1%;
+	margin-bottom: 5px;
+	color: black;
+}
+
+footer {
+	background: #dbf1ff;
+	text-align: center;
+}
+
+nav a {
+	margin: 0px 10px 0px 0px;
+}
+
+input[type=text]{
+	border: 2px inset black;
+  	border-radius: 12px;
+  	padding: 5px;;
+}
+
+select {
+	margin-top:10px;
+	padding: 0,5%;
+	margin-bottom: 10px;
+}
+
+@media screen and (max-width: 600px){
+	header,footer {
+	display: none
+	}
+}
